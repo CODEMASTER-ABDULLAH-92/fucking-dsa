@@ -9,7 +9,7 @@ Welcome to this open-source **Data Structures & Algorithms** repository! This pr
 
 ---
 
-## 🗺️ Repository Roadmap
+## Repository Roadmap
 
 We actively follow this structured roadmap as we build out the repository. Contributors are encouraged to pick any topic or pattern below and add their solutions to the corresponding directory.
 
@@ -72,7 +72,7 @@ fucking-dsa/
 
 ---
 
-## 🤝 How to Contribute
+## How to Contribute
 
 Follow these steps to clone the repository and add your solutions:
 
@@ -116,7 +116,7 @@ git push origin add-cpp-string-implementation
 
 ---
 
-## 🌐 Supported & Wanted Languages
+## Supported & Wanted Languages
 
 - [ ] **Python** (Base Implementations)
 - [ ] **C++**
